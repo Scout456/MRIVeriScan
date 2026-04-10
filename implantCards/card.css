@@ -1,0 +1,116 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Open Sans", Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #2c3e50;
+}
+
+/* Page Centering */
+.page-center {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+/* Card */
+.implant-card {
+  width: 100%;
+  max-width: 520px;
+  background-color: #ffffff;
+  border: 1px solid #d6dde5;
+  border-left: 6px solid #004080;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.implant-header {
+  padding: 1.25rem;
+  background-color: #f7f9fc;
+  border-bottom: 1px solid #e5e9ef;
+}
+
+.implant-header h1 {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.implant-status {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  color: #556b82;
+}
+
+/* Body */
+.implant-body {
+  padding: 1.25rem;
+}
+
+.implant-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px dashed #e0e6ed;
+}
+
+.implant-row:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.value {
+  font-size: 0.9rem;
+  text-align: right;
+}
+
+/* Footer */
+.implant-footer {
+  padding: 1.25rem;
+  border-top: 1px solid #e5e9ef;
+  background-color: #f7f9fc;
+  text-align: center;
+}
+
+.doc-button {
+  display: inline-block;
+  padding: 0.65rem 1.4rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #004080;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.doc-button:hover {
+  background-color: #003366;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 480px) {
+  .implant-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .value {
+    text-align: left;
+    color: #34495e;
+  }
+}
+

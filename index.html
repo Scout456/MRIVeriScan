@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NQKB2Y7PE4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag("js", new Date());
+        gtag("config", "G-NQKB2Y7PE4");
+    </script>
+    
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Medical Imaging Portal - MRI Implant Compatibility Center</title>
+    <meta name="description" content="Professional medical portal for MRI implant compatibility verification and clinical resources">
+    <link rel="icon" type="image/png" href="/images/favicon.ico" />
+
+    <!-- Professional Medical Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
+          integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" 
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Animation Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <link rel="stylesheet" href="medical_portal_style.css" />
+</head>
+<body>
+    <!-- Medical Header with Professional Branding -->
+    <header class="medical-header">
+        <div class="header-content">
+            <div class="logo-section">
+                <i class="fas fa-heartbeat medical-icon"></i>
+                <h1 class="portal-title">Medical Imaging Portal</h1>
+                <p class="portal-subtitle">MRI Implant Compatibility Center</p>
+            </div>
+            <nav class="main-navigation">
+                <button class="nav-toggle" onclick="openNav()" aria-label="Open navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Professional Navigation Overlay -->
+    <div id="myNav" class="medical-overlay">
+        <button class="close-nav" onclick="closeNav()" aria-label="Close navigation">
+            <i class="fas fa-times"></i>
+        </button>
+
+        <div class="overlay-content">
+            <div class="nav-header">
+                <h2>Clinical Resources</h2>
+                <p class="nav-description">Comprehensive implant compatibility database and clinical guidelines</p>
+            </div>
+
+            <!-- Cardiac Device Manufacturers -->
+            <section class="manufacturer-section">
+                <div class="section-header">
+                    <i class="fas fa-heart medical-section-icon"></i>
+                    <h3>Cardiac Device Manufacturers</h3>
+                </div>
+
+                <div class="manufacturer-card medtronic-section">
+                    <h4><i class="fas fa-building"></i> Medtronic</h4>
+                    <div class="resource-links">
+                        <a href="https://manuals.medtronic.com/manuals/main/en_US/home/index" target="_blank" class="resource-link">
+                            <i class="fas fa-book-medical"></i>
+                            <span>Clinical Manual Library</span>
+                        </a>
+                        <a href="https://www.medtronichub.com/mriverify/search/patient" target="_blank" class="resource-link">
+                            <i class="fas fa-search-plus"></i>
+                            <span>MRI Verification System</span>
+                        </a>
+                        <a href="https://www.medtronic.com/content/dam/medtronic-com/01_crhf/brady/pdfs/mr-conditional-cardiac-device-summary-chart.pdf?bypassIM=true" target="_blank" class="resource-link">
+                            <i class="fas fa-file-medical"></i>
+                            <span>MR-Conditional Device Summary</span>
+                        </a>
+                        <a href="Docs/ipadOk.html" target="_blank" class="resource-link">
+                            <i class="fas fa-tablet-alt"></i>
+                            <span>Device Compatibility Guide</span>
+                        </a>
+                        <a href="https://www.medtronic.com/content/dam/medtronic-com/ca-en/hcp/documents/MRI/cardiology-order-formCanadaJanuary2018.pdf" target="_blank" class="resource-link">
+                            <i class="fas fa-clipboard-list"></i>
+                            <span>Clinical Order Form</span>
+                        </a>
+                    </div>
+                    <div class="contact-info">
+                        <p class="phone-number"><i class="fas fa-phone-alt"></i> Clinical Support: 800-633-8766</p>
+                        <a href="phoneNumbers.html" target="_blank" class="contact-link">Representative Directory</a>
+                    </div>
+                </div>
+
+                <div class="manufacturer-card biotronik-section">
+                    <h4><i class="fas fa-building"></i> Biotronik</h4>
+                    <div class="resource-links">
+                        <a href="https://www.promricheck.com/spring/main?execution=e2s1" target="_blank" class="resource-link">
+                            <i class="fas fa-book-medical"></i>
+                            <span>ProMRI Clinical Manuals</span>
+                        </a>
+                        <a href="https://www.biotronik.com/static/training/promri-clinician-training/presentation_content/external_files/7%20Cardiology%20Order_FM039r2sc.pdf" target="_blank" class="resource-link">
+                            <i class="fas fa-clipboard-list"></i>
+                            <span>Clinical Order Form</span>
+                        </a>
+                    </div>
+                    <div class="contact-info">
+                        <p class="phone-number"><i class="fas fa-phone-alt"></i> Clinical Support: 800-547-0394</p>
+                        <a href="phoneNumbers.html" target="_blank" class="contact-link">Representative Directory</a>
+                    </div>
+                </div>
+
+                <div class="manufacturer-card abbott-section">
+                    <h4><i class="fas fa-building"></i> Abbott / St. Jude Medical</h4>
+                    <div class="resource-links">
+                        <a href="https://mri.merlin.net/" target="_blank" class="resource-link">
+                            <i class="fas fa-search-plus"></i>
+                            <span>MRI Ready Product Database</span>
+                        </a>
+                        <a href="https://manuals.sjm.com/Search-Form?re=North-America&cc=US&ct=professional&ln=EN" target="_blank" class="resource-link">
+                            <i class="fas fa-book-medical"></i>
+                            <span>Clinical Product Manuals</span>
+                        </a>
+                        <a href="https://www.cardiovascular.abbott/content/dam/bss/divisionalsites/cv/hcp/documents/Abbott-MRI-Ready-System-Clinician-Checklist.pdf" target="_blank" class="resource-link">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>MRI Scan Clinical Checklist</span>
+                        </a>
+                        <a href="https://www.cardiovascular.abbott/content/dam/cv/cardiovascular/hcp/documents/crm-mri-ready-system-checklist-v2.pdf" target="_blank" class="resource-link">
+                            <i class="fas fa-clipboard-list"></i>
+                            <span>Clinical Order Form</span>
+                        </a>
+                    </div>
+                    <div class="contact-info">
+                        <p class="phone-number"><i class="fas fa-phone-alt"></i> Clinical Support: 800-722-3774</p>
+                        <a href="phoneNumbers.html" target="_blank" class="contact-link">Representative Directory</a>
+                    </div>
+                </div>
+
+                <div class="manufacturer-card boston-section">
+                    <h4><i class="fas fa-building"></i> Boston Scientific</h4>
+                    <div class="resource-links">
+                        <a href="https://www.bostonscientific.com/elabeling/us/en/home/healthcare-professionals.html" target="_blank" class="resource-link">
+                            <i class="fas fa-book-medical"></i>
+                            <span>Clinical Product Literature</span>
+                        </a>
+                        <a href="https://www.bostonscientific.com/content/dam/bostonscientific/Rhythm%20Management/portfolio-group/ImageReady/ImageReadyModelMatrix.pdf" target="_blank" class="resource-link">
+                            <i class="fas fa-list-alt"></i>
+                            <span>ImageReady MR-Conditional Models</span>
+                        </a>
+                        <a href="https://www.bostonscientific.com/content/dam/bostonscientific/Rhythm%20Management/portfolio-group/ImageReady/Order%20Form%20ImageReady%20MR-Conditional%20Pacing%20Systems.pdf" target="_blank" class="resource-link">
+                            <i class="fas fa-clipboard-list"></i>
+                            <span>Clinical Order Form</span>
+                        </a>
+                    </div>
+                    <div class="contact-info">
+                        <p class="phone-number"><i class="fas fa-phone-alt"></i> Clinical Support: 800-227-3422</p>
+                        <p class="phone-number"><i class="fas fa-phone-alt"></i> Technical Line: 651-581-0507</p>
+                        <a href="phoneNumbers.html" target="_blank" class="contact-link">Representative Directory</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Neurostimulation Devices -->
+            <section class="manufacturer-section">
+                <div class="section-header">
+                    <i class="fas fa-brain medical-section-icon"></i>
+                    <h3>Deep Brain Stimulation (DBS) Systems</h3>
+                </div>
+
+                <div class="dbs-eligibility-section">
+                    <div class="eligibility-notice">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <p><strong>Clinical Requirement:</strong> MRI eligibility reports must be completed by the managing physician or DBS specialist prior to imaging.</p>
+                    </div>
+
+                    <div class="dbs-forms">
+                        <a href="Docs/medtronicEligibilityReportForDBS.pdf" target="_blank" class="dbs-form-link">
+                            <i class="fas fa-file-medical-alt"></i>
+                            <span>Medtronic DBS MRI Eligibility Report</span>
+                        </a>
+                        <a href="https://www.bostonscientific.com/content/dam/ImageReady/English/Images/Vercise%20Directional%20Systems%20ImageReady%20MRI%20Checklist.pdf" target="_blank" class="dbs-form-link">
+                            <i class="fas fa-file-medical-alt"></i>
+                            <span>Boston Scientific DBS MRI Eligibility Report</span>
+                        </a>
+                        <a href="abbottImplants/abbottDBS-form.pdf" target="_blank" class="dbs-form-link">
+                            <i class="fas fa-file-medical-alt"></i>
+                            <span>Abbott DBS MRI Eligibility Report</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Clinical Resources -->
+            <section class="clinical-resources">
+                <div class="section-header">
+                    <i class="fas fa-stethoscope medical-section-icon"></i>
+                    <h3>Clinical Guidelines & Resources</h3>
+                </div>
+
+                <div class="resource-grid">
+                    <a href="implantGuides/eeg.html" target="_blank" class="clinical-resource-card">
+                        <i class="fas fa-wave-square"></i>
+                        <h4>EEG Electrodes</h4>
+                        <p>Rhythmlink MR-Conditional Guidelines</p>
+                    </a>
+
+                    <a href="Docs/MARs Philips.pdf" target="_blank" class="clinical-resource-card">
+                        <i class="fas fa-cog"></i>
+                        <h4>MARS Protocol</h4>
+                        <p>Metal Artifact Reduction Sequence</p>
+                    </a>
+
+                    <a href="https://www.davita.com/tools/gfr-calculator" target="_blank" class="clinical-resource-card">
+                        <i class="fas fa-calculator"></i>
+                        <h4>GFR Calculator</h4>
+                        <p>Renal Function Assessment Tool</p>
+                    </a>
+
+                    <a href="Docs/implantProtocols .pdf" target="_blank" class="clinical-resource-card">
+                        <i class="fas fa-procedures"></i>
+                        <h4>Imaging Protocols</h4>
+                        <p>Institutional Implant Guidelines</p>
+                    </a>
+
+                    <a href="../implantGuides/NSF.pdf" target="_blank" class="clinical-resource-card">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <h4>NSF Guidelines</h4>
+                        <p>Nephrogenic Systemic Fibrosis Prevention</p>
+                    </a>
+
+                    <a href="Docs/preMedContrast.html" target="_blank" class="clinical-resource-card">
+                        <i class="fas fa-pills"></i>
+                        <h4>Contrast Premedication</h4>
+                        <p>Allergy Prevention Protocols</p>
+                    </a>
+
+                    <a href="Docs/MRIpregnant.pdf" target="_blank" class="clinical-resource-card">
+                        <i class="fas fa-baby"></i>
+                        <h4>Pregnancy Policy</h4>
+                        <p>MRI Safety During Pregnancy</p>
+                    </a>
+
+                    <a href="https://ris.evpsradiology.com/#/" target="_blank" class="clinical-resource-card">
+                        <i class="fas fa-desktop"></i>
+                        <h4>RIS Portal</h4>
+                        <p>Radiology Information System</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Technical Specifications -->
+            <section class="technical-specs">
+                <div class="section-header">
+                    <i class="fas fa-cogs medical-section-icon"></i>
+                    <h3>Technical Specifications</h3>
+                </div>
+
+                <details class="gradient-details">
+                    <summary class="technical-summary">
+                        <i class="fas fa-magnet"></i>
+                        Maximum Spatial Gradient Information
+                    </summary>
+                    <div class="gradient-content">
+                        <div class="gradient-specs">
+                            <div class="spec-item">
+                                <strong>1.5T Systems:</strong> 840 gauss/cm maximum spatial gradient
+                            </div>
+                            <div class="spec-item">
+                                <strong>3T Systems:</strong> 1700 gauss/cm maximum spatial gradient
+                            </div>
+                        </div>
+                        <div class="clinical-note">
+                            <i class="fas fa-info-circle"></i>
+                            <p><strong>Clinical Note:</strong> For devices with manufacturer recommendations of "Static magnetic field ≤3T and maximum spatial gradient ≤720 gauss/cm," scanning on 1.5T systems is permitted even though the gradient exceeds 720 gauss/cm, as the safety margin allows for double the specified gradient at lower field strengths (per Dr. Kantartzis guidelines).</p>
+                        </div>
+                    </div>
+                </details>
+            </section>
+        </div>
+    </div>
+
+    <!-- Professional Search Interface -->
+    <main class="main-content">
+        <section class="search-section">
+            <div class="search-container">
+                <div class="search-header">
+                    <h2>Implant Compatibility Search</h2>
+                    <p>Enter device model number or manufacturer name for MRI compatibility verification</p>
+                </div>
+                
+                <form autocomplete="off" action="#" class="professional-search-bar">
+                    <div class="search-input-group">
+                        <i class="fas fa-search search-icon"></i>
+                        <input
+                            type="search"
+                            name="search"
+                            id="implantSearch"
+                            placeholder="Enter implant model number or device name..."
+                            autocomplete="off"
+                            class="search-input"
+                        />
+                        <button
+                            class="search-button"
+                            type="submit"
+                            value="submit"
+                            id="searchSubmit"
+                            aria-label="Search for implant compatibility"
+                        >
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </form>
+                
+                <div id="searchResults" class="search-results"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="medical_portal_script.js"></script>
+</body>
+</html>

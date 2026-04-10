@@ -1,0 +1,697 @@
+/* Medical Professional CSS Reset */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Medical Professional Color Palette */
+:root {
+    --medical-primary: #2c5aa0;
+    --medical-secondary: #1e3a5f;
+    --medical-accent: #4a90e2;
+    --medical-success: #27ae60;
+    --medical-warning: #f39c12;
+    --medical-danger: #e74c3c;
+    --medical-light: #f8f9fa;
+    --medical-dark: #2c3e50;
+    --medical-gray: #6c757d;
+    --medical-border: #dee2e6;
+    --medical-shadow: rgba(44, 90, 160, 0.1);
+    --medical-gradient: linear-gradient(135deg, #2c5aa0 0%, #4a90e2 100%);
+    --text-primary: #2c3e50;
+    --text-secondary: #6c757d;
+    --text-light: #ffffff;
+}
+
+/* Professional Typography */
+body {
+    font-family: 'Inter', 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+    color: var(--text-primary);
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Medical Header Styling */
+.medical-header {
+    background: var(--medical-gradient);
+    color: var(--text-light);
+    padding: 1rem 0;
+    box-shadow: 0 4px 20px var(--medical-shadow);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.medical-icon {
+    font-size: 2.5rem;
+    color: var(--medical-light);
+    animation: pulse 2s infinite;
+}
+
+.portal-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -0.02em;
+}
+
+.portal-subtitle {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    font-weight: 300;
+    margin: 0;
+}
+
+.nav-toggle {
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    color: var(--text-light);
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.2rem;
+}
+
+.nav-toggle:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* Professional Navigation Overlay */
+.medical-overlay {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    background: linear-gradient(135deg, var(--medical-secondary) 0%, var(--medical-primary) 100%);
+    overflow-x: hidden;
+    overflow-y: auto;
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.close-nav {
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    background: none;
+    border: none;
+    color: var(--text-light);
+    font-size: 2rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    z-index: 1001;
+}
+
+.close-nav:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: rotate(90deg);
+}
+
+.overlay-content {
+    position: relative;
+    width: 100%;
+    padding: 4rem 2rem 2rem;
+    max-width: 500px;
+}
+
+.nav-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-header h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--text-light);
+    margin-bottom: 0.5rem;
+}
+
+.nav-description {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+/* Manufacturer Sections */
+.manufacturer-section {
+    margin-bottom: 3rem;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.medical-section-icon {
+    font-size: 1.5rem;
+    color: var(--medical-accent);
+}
+
+.section-header h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--text-light);
+}
+
+.manufacturer-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.manufacturer-card:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.manufacturer-card h4 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--text-light);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.resource-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.resource-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.resource-link:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: var(--text-light);
+    transform: translateX(5px);
+}
+
+.resource-link i {
+    font-size: 1rem;
+    width: 20px;
+    text-align: center;
+    color: var(--medical-accent);
+}
+
+.contact-info {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 1rem;
+}
+
+.phone-number {
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.contact-link {
+    color: var(--medical-accent);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.contact-link:hover {
+    color: var(--text-light);
+}
+
+/* DBS Section Styling */
+.dbs-eligibility-section {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 2rem;
+    backdrop-filter: blur(10px);
+}
+
+.eligibility-notice {
+    background: rgba(243, 156, 18, 0.2);
+    border: 1px solid rgba(243, 156, 18, 0.3);
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.eligibility-notice i {
+    color: var(--medical-warning);
+    font-size: 1.2rem;
+    margin-top: 0.2rem;
+}
+
+.eligibility-notice p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.dbs-forms {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.dbs-form-link {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.dbs-form-link:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: var(--text-light);
+    transform: translateY(-2px);
+}
+
+/* Clinical Resources Grid */
+.clinical-resources {
+    margin-bottom: 3rem;
+}
+
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.clinical-resource-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-decoration: none;
+    color: var(--text-light);
+    transition: all 0.3s ease;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+.clinical-resource-card:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.clinical-resource-card i {
+    font-size: 2rem;
+    color: var(--medical-accent);
+    margin-bottom: 1rem;
+}
+
+.clinical-resource-card h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.clinical-resource-card p {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.4;
+}
+
+/* Technical Specifications */
+.technical-specs {
+    margin-bottom: 2rem;
+}
+
+.gradient-details {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+}
+
+.technical-summary {
+    padding: 1.5rem 2rem;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-light);
+    font-weight: 600;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: all 0.3s ease;
+}
+
+.technical-summary:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.gradient-content {
+    padding: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.gradient-specs {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.spec-item {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    color: var(--text-light);
+    font-size: 0.95rem;
+}
+
+.clinical-note {
+    background: rgba(74, 144, 226, 0.2);
+    border: 1px solid rgba(74, 144, 226, 0.3);
+    border-radius: 8px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.clinical-note i {
+    color: var(--medical-accent);
+    font-size: 1.2rem;
+    margin-top: 0.2rem;
+}
+
+.clinical-note p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Main Content Area */
+.main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+
+
+.search-section {
+    text-align: center;
+}
+
+.search-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.search-header {
+    margin-bottom: 3rem;
+}
+
+.search-header h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--medical-primary);
+    margin-bottom: 1rem;
+    letter-spacing: -0.02em;
+}
+
+.search-header p {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    font-weight: 300;
+}
+
+/* Professional Search Bar */
+.professional-search-bar {
+    margin-bottom: 2rem;
+}
+
+.search-input-group {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px var(--medical-shadow);
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.search-input-group:focus-within {
+    border-color: var(--medical-accent);
+    box-shadow: 0 12px 40px rgba(44, 90, 160, 0.2);
+    transform: translateY(-2px);
+}
+
+.search-icon {
+    position: absolute;
+    left: 1.5rem;
+    color: var(--medical-gray);
+    font-size: 1.1rem;
+    z-index: 2;
+}
+
+.search-input {
+    flex: 1;
+    padding: 1.25rem 1.5rem 1.25rem 3.5rem;
+    border: none;
+    outline: none;
+    font-size: 1.1rem;
+    color: var(--text-primary);
+    background: transparent;
+    font-family: inherit;
+}
+
+.search-input::placeholder {
+    color: var(--medical-gray);
+    font-weight: 300;
+}
+
+.search-button {
+    background: var(--medical-gradient);
+    border: none;
+    padding: 1.25rem 2rem;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.1rem;
+}
+
+.search-button:hover {
+    background: linear-gradient(135deg, #1e3a5f 0%, #2c5aa0 100%);
+    transform: translateX(2px);
+}
+
+/* Search Results */
+.search-results {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px var(--medical-shadow);
+    max-height: 400px;
+    overflow-y: auto;
+    margin-top: 1rem;
+    border: 1px solid var(--medical-border);
+}
+
+.search-results ul {
+    list-style: none;
+}
+
+.search-results li {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid var(--medical-border);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+    color: var(--text-primary);
+}
+
+.search-results li:hover {
+    background: var(--medical-light);
+    color: var(--medical-primary);
+    transform: translateX(5px);
+}
+
+.search-results li:last-child {
+    border-bottom: none;
+}
+
+
+/* Animations */
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header-content {
+        padding: 0 1rem;
+    }
+    
+    .portal-title {
+        font-size: 1.4rem;
+    }
+    
+    .portal-subtitle {
+        font-size: 0.8rem;
+    }
+    
+    .overlay-content {
+        padding: 3rem 1rem 2rem;
+    }
+    
+    .nav-header h2 {
+        font-size: 1.8rem;
+    }
+    
+    .manufacturer-card {
+        padding: 1.5rem;
+    }
+    
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .main-content {
+        padding: 2rem 1rem;
+    }
+    
+    .search-header h2 {
+        font-size: 2rem;
+    }
+    
+    .search-input-group {
+        border-radius: 12px;
+    }
+    
+    .search-input {
+        padding: 1rem 1rem 1rem 3rem;
+        font-size: 1rem;
+    }
+    
+    .search-button {
+        padding: 1rem 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-section {
+        gap: 0.5rem;
+    }
+    
+    .medical-icon {
+        font-size: 2rem;
+    }
+    
+    .portal-title {
+        font-size: 1.2rem;
+    }
+    
+    .portal-subtitle {
+        display: none;
+    }
+    
+    .search-header h2 {
+        font-size: 1.8rem;
+    }
+    
+    .search-header p {
+        font-size: 1rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .medical-overlay,
+    .nav-toggle,
+    .search-section {
+        display: none;
+    }
+    
+    body {
+        background: white;
+        color: black;
+    }
+    
+    .medical-header {
+        background: white;
+        color: black;
+        box-shadow: none;
+    }
+}
